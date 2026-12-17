@@ -30,6 +30,8 @@ The original project document specifies Java Swing and a 9x9 board. This version
 - `GameHistory.java` — singly linked list of completed games
 - `SudokuConsole.java` — console interaction
 
+See [VIVA_GUIDE.md](./VIVA_GUIDE.md) for a detailed explanation of the program flow and data structures.
+
 ## Run in Eclipse
 1. Extract the ZIP.
 2. In Eclipse choose **File > Import > General > Projects from Folder or Archive**.
