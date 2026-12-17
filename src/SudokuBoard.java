@@ -8,8 +8,8 @@ public class SudokuBoard {
     private final int[][] board;
 
     public SudokuBoard(int size) {
-        if (size != 4 && size != 6 && size != 9) {
-            throw new IllegalArgumentException("Board size must be 4, 6 or 9.");
+        if (size != 4 && size != 9) {
+            throw new IllegalArgumentException("Board size must be 4 or 9.");
         }
 
         this.size = size;
@@ -46,41 +46,6 @@ public class SudokuBoard {
                     {3, 0, 1, 0},
                     {0, 1, 4, 0},
                     {4, 0, 0, 1}
-                }
-            };
-        } else if (size == 6) {
-            puzzles = new int[][][] {
-                {
-                    {1, 2, 3, 0, 5, 0},
-                    {0, 5, 0, 1, 0, 3},
-                    {2, 0, 4, 0, 6, 0},
-                    {0, 6, 0, 2, 0, 4},
-                    {3, 0, 5, 0, 1, 0},
-                    {0, 1, 0, 3, 0, 5}
-                },
-                {
-                    {0, 2, 0, 4, 0, 6},
-                    {4, 0, 6, 0, 2, 0},
-                    {0, 3, 4, 0, 0, 1},
-                    {5, 0, 0, 2, 0, 4},
-                    {0, 4, 0, 6, 1, 0},
-                    {6, 0, 2, 0, 4, 0}
-                },
-                {
-                    {1, 2, 0, 0, 5, 0},
-                    {0, 5, 6, 0, 2, 0},
-                    {2, 0, 0, 5, 0, 1},
-                    {0, 6, 1, 0, 3, 4},
-                    {3, 0, 5, 6, 0, 2},
-                    {6, 0, 0, 3, 4, 0}
-                },
-                {
-                    {0, 2, 3, 0, 0, 6},
-                    {4, 5, 0, 1, 0, 0},
-                    {0, 3, 0, 0, 6, 1},
-                    {5, 0, 1, 2, 0, 4},
-                    {3, 4, 0, 6, 1, 0},
-                    {0, 1, 2, 0, 4, 5}
                 }
             };
         } else {
